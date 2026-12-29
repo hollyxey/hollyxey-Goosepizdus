@@ -201,7 +201,7 @@ function screen(title,text,btn){
   $('go').onclick=()=>{o.style.display='none';kills=0;lives=3;combo=0;spawn()};
   $('share').onclick=()=>{
     // впиши сюда ссылку на своего бота
-    const link='https://t.me/YOUR_BOT';
+    const link='https://t.me/Goosepizdusbot/Goosepizdus';
     const url='https://t.me/share/url?url='+encodeURIComponent(link)+'&text='+encodeURIComponent(`Я отправил в полёт гусей: ${save.best}. Слабо больше?`);
     tg&&tg.initData?tg.openTelegramLink(url):window.open(url);
   };
